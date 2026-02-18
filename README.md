@@ -1,16 +1,20 @@
-## Hi there 👋
 
-<!--
-**divyasrijampana23/divyasrijampana23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hi, I'm Divya 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+MS in Information Science & Data Analytics @ University at Albany, State University of New York
+
+I build data systems that turn messy datasets into reliable insights.
+
+⚡ Automated ETL pipelines (80% reduction in manual work)  
+📊 Built interactive Power BI dashboards for institutional decision-making  
+📈 Developed ML models with up to 94% predictive accuracy  
+
+### Tech Stack
+Python • SQL • Power BI • Scikit-Learn • TensorFlow • Excel
+
+---
+
+Currently exploring advanced analytics, predictive modeling, and scalable data workflows.
+
+📫 divyasrij23@gmail.com
